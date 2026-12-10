@@ -1,0 +1,9 @@
+.venv/
+.idea/
+__pycache__/
+*.pyc
+*.db
+gunicorn.log
+tools/
+zad-2.3/java-getting-started/
+prywatne/
