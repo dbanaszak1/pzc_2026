@@ -1,0 +1,8 @@
+OK: D01 wersja 1
+OK: D02 wersja 2
+OK: D03 wersja 1
+OK: D04 wersja 1
+OK: OWN01 wersja 1
+OK: sprawdz manifest-k3.json
+NEW01 after rollback: HTTP 404
+D02 now: Budzet: 1800 PLN.

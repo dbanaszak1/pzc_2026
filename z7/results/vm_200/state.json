@@ -1,0 +1,111 @@
+{
+ "job": {
+  "start": 0,
+  "stop": 2000,
+  "seed": "pzc-partia",
+  "iterations": 200000
+ },
+ "chunk_size": 200,
+ "chunks": {
+  "427f380b63bc4a1b": {
+   "id": "427f380b63bc4a1b",
+   "start": 0,
+   "stop": 200,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 474991897,
+   "worker": "vm"
+  },
+  "8ceab13ec07d6054": {
+   "id": "8ceab13ec07d6054",
+   "start": 200,
+   "stop": 400,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 74557014,
+   "worker": "vm"
+  },
+  "48079fa4c5162399": {
+   "id": "48079fa4c5162399",
+   "start": 400,
+   "stop": 600,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 526574075,
+   "worker": "vm"
+  },
+  "768f2b60c15560c4": {
+   "id": "768f2b60c15560c4",
+   "start": 600,
+   "stop": 800,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 528110719,
+   "worker": "vm"
+  },
+  "6794db6fce717729": {
+   "id": "6794db6fce717729",
+   "start": 800,
+   "stop": 1000,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 602807394,
+   "worker": "vm"
+  },
+  "a4dde6402befa426": {
+   "id": "a4dde6402befa426",
+   "start": 1000,
+   "stop": 1200,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 445533523,
+   "worker": "vm"
+  },
+  "88c6f74e32f655b5": {
+   "id": "88c6f74e32f655b5",
+   "start": 1200,
+   "stop": 1400,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 544854755,
+   "worker": "vm"
+  },
+  "15cc1ee51d4182b4": {
+   "id": "15cc1ee51d4182b4",
+   "start": 1400,
+   "stop": 1600,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 160280520,
+   "worker": "vm"
+  },
+  "3aac5fc838bc4531": {
+   "id": "3aac5fc838bc4531",
+   "start": 1600,
+   "stop": 1800,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 9200370,
+   "worker": "vm"
+  },
+  "3097d31e794c4cd4": {
+   "id": "3097d31e794c4cd4",
+   "start": 1800,
+   "stop": 2000,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 405650125,
+   "worker": "vm"
+  }
+ }
+}

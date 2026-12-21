@@ -1,0 +1,15 @@
+dokku version 0.38.34
+Docker version 27.5.1, build 9f9e405
+nginx version: nginx/1.24.0 (Ubuntu)
+Ubuntu 24.04.1 LTS
+       Storage build mounts:                
+       Storage deploy mounts:               -v /var/lib/dokku/data/storage/pzc-stan:/data
+       Storage run mounts:                  -v /var/lib/dokku/data/storage/pzc-stan:/data
+       Ports map:                     http:80:8080
+total 24
+-rw-r--r-- 1 1000 1000 11 Dec 21 16:46 faulttest.json
+-rw-r--r-- 1 1000 1000 50 Dec 21 16:46 test55acd71affde.json
+-rw-r--r-- 1 1000 1000 50 Dec 21 16:44 test5b7717c5ece6.json
+-rw-r--r-- 1 1000 1000 50 Dec 21 16:45 test8dc031bd6288.json
+-rw-r--r-- 1 1000 1000 50 Dec 21 16:44 test8e9882e78b80.json
+-rw-r--r-- 1 1000 1000 50 Dec 21 16:46 testb8255c2b6cb1.json

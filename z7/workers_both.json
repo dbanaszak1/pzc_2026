@@ -1,0 +1,2 @@
+[{"name": "local", "cmd": ["python3", "oblicz.py"]},
+ {"name": "vm", "cmd": ["ssh", "-o", "BatchMode=yes", "root@2.30.161.81", "python3", "z7/oblicz.py"]}]

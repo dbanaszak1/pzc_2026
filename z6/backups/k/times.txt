@@ -1,0 +1,7 @@
+last write before K3: 2026-12-21T15:56:04Z
+targets: RPO 5 min, RTO 30 min
+vm prepared (image built): 2026-12-21T16:38:54Z, prep start 2026-12-21T16:38:40Z
+restore1 script start: 2026-12-21T16:38:54Z, read+write OK: 2026-12-21T16:39:02Z
+bad write (etap3): 2026-12-21T16:39:13Z
+service stopped: 2026-12-21T16:39:17Z
+restore2 read+write OK: 2026-12-21T16:39:27Z

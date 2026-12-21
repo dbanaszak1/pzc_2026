@@ -1,0 +1,14 @@
+2026-12-21T15:45:01Z START id=20261221T154501Z-9600 source=root@2.30.161.81:/root/z6/data
+root@2.30.161.81: Permission denied (publickey,password).
+root@2.30.161.81: Permission denied (publickey,password).
+2026-12-21T15:45:02Z FAIL id=20261221T154501Z-9600 rc=255
+2026-12-21T15:45:02Z exit=255
+2026-12-21T15:50:01Z START id=20261221T155001Z-4578 source=root@2.30.161.81:/root/z6/data
+2026-12-21T15:50:04Z OK id=20261221T155001Z-4578 file=backup-20261221T155001Z-4578.tar.gz size=456
+2026-12-21T15:50:04Z exit=0
+2026-12-21T15:55:01Z START id=20261221T155501Z-8887 source=root@2.30.161.81:/root/z6/data
+2026-12-21T15:55:04Z OK id=20261221T155501Z-8887 file=backup-20261221T155501Z-8887.tar.gz size=456
+2026-12-21T15:55:04Z exit=0
+backup dir not writable: backups/schedule
+2026-12-21T15:55:24Z FAIL id=20261221T155524Z-2524 rc=2
+manual failure exit=2

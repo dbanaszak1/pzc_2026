@@ -1,0 +1,20 @@
+{
+  "D01": {
+    "file": "D01.txt",
+    "version": 1,
+    "size": 29,
+    "sha256": "b9eaa3c8c184ba7ecbe161f8774c1dbfbc554450341283bd4acc7245c335654f"
+  },
+  "D02": {
+    "file": "D02.txt",
+    "version": 1,
+    "size": 18,
+    "sha256": "7e2c9ea14e3d205550400c76cf96c6537c0cead737edf145b7ded0e26351431e"
+  },
+  "D03": {
+    "file": "D03.txt",
+    "version": 1,
+    "size": 25,
+    "sha256": "da24ef38320c427112965038332eff9b600eb0afbf3c9c2917440060283fddc9"
+  }
+}

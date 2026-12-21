@@ -1,0 +1,202 @@
+{"t": 1797867020.63, "event": "start", "pending": 100, "workers": ["vm"]}
+{"t": 1797867020.631, "event": "assigned", "chunk": "b2dfd8ee10d8ca55", "worker": "vm", "start": 0, "stop": 20}
+{"t": 1797867022.752, "event": "done", "chunk": "b2dfd8ee10d8ca55", "worker": "vm", "start": 0, "stop": 20, "seconds": 1.031}
+{"t": 1797867022.754, "event": "assigned", "chunk": "a0163f0506beff25", "worker": "vm", "start": 20, "stop": 40}
+{"t": 1797867024.388, "event": "done", "chunk": "a0163f0506beff25", "worker": "vm", "start": 20, "stop": 40, "seconds": 1.007}
+{"t": 1797867024.39, "event": "assigned", "chunk": "5d2b5be32423453a", "worker": "vm", "start": 40, "stop": 60}
+{"t": 1797867026.336, "event": "done", "chunk": "5d2b5be32423453a", "worker": "vm", "start": 40, "stop": 60, "seconds": 1.227}
+{"t": 1797867026.338, "event": "assigned", "chunk": "ac693a00ae28a4cc", "worker": "vm", "start": 60, "stop": 80}
+{"t": 1797867028.076, "event": "done", "chunk": "ac693a00ae28a4cc", "worker": "vm", "start": 60, "stop": 80, "seconds": 1.115}
+{"t": 1797867028.078, "event": "assigned", "chunk": "599942689944264b", "worker": "vm", "start": 80, "stop": 100}
+{"t": 1797867029.807, "event": "done", "chunk": "599942689944264b", "worker": "vm", "start": 80, "stop": 100, "seconds": 1.172}
+{"t": 1797867029.809, "event": "assigned", "chunk": "6565e5a6cba24da0", "worker": "vm", "start": 100, "stop": 120}
+{"t": 1797867031.556, "event": "done", "chunk": "6565e5a6cba24da0", "worker": "vm", "start": 100, "stop": 120, "seconds": 1.052}
+{"t": 1797867031.558, "event": "assigned", "chunk": "486f6c5fd9b0928e", "worker": "vm", "start": 120, "stop": 140}
+{"t": 1797867033.299, "event": "done", "chunk": "486f6c5fd9b0928e", "worker": "vm", "start": 120, "stop": 140, "seconds": 1.081}
+{"t": 1797867033.302, "event": "assigned", "chunk": "a9dcdaf83d2dbfd1", "worker": "vm", "start": 140, "stop": 160}
+{"t": 1797867034.937, "event": "done", "chunk": "a9dcdaf83d2dbfd1", "worker": "vm", "start": 140, "stop": 160, "seconds": 1.026}
+{"t": 1797867034.939, "event": "assigned", "chunk": "dc3eaffd17da0151", "worker": "vm", "start": 160, "stop": 180}
+{"t": 1797867036.868, "event": "done", "chunk": "dc3eaffd17da0151", "worker": "vm", "start": 160, "stop": 180, "seconds": 1.014}
+{"t": 1797867036.87, "event": "assigned", "chunk": "ddb6ce122db9f8a8", "worker": "vm", "start": 180, "stop": 200}
+{"t": 1797867038.521, "event": "done", "chunk": "ddb6ce122db9f8a8", "worker": "vm", "start": 180, "stop": 200, "seconds": 1.018}
+{"t": 1797867038.523, "event": "assigned", "chunk": "2cf561fe9140135c", "worker": "vm", "start": 200, "stop": 220}
+{"t": 1797867040.16, "event": "done", "chunk": "2cf561fe9140135c", "worker": "vm", "start": 200, "stop": 220, "seconds": 1.012}
+{"t": 1797867040.162, "event": "assigned", "chunk": "621b6a8bb4781b3b", "worker": "vm", "start": 220, "stop": 240}
+{"t": 1797867041.795, "event": "done", "chunk": "621b6a8bb4781b3b", "worker": "vm", "start": 220, "stop": 240, "seconds": 0.985}
+{"t": 1797867041.797, "event": "assigned", "chunk": "eae6ee2f3580a785", "worker": "vm", "start": 240, "stop": 260}
+{"t": 1797867043.437, "event": "done", "chunk": "eae6ee2f3580a785", "worker": "vm", "start": 240, "stop": 260, "seconds": 0.978}
+{"t": 1797867043.439, "event": "assigned", "chunk": "dcecc0bd6157b918", "worker": "vm", "start": 260, "stop": 280}
+{"t": 1797867045.383, "event": "done", "chunk": "dcecc0bd6157b918", "worker": "vm", "start": 260, "stop": 280, "seconds": 1.03}
+{"t": 1797867045.385, "event": "assigned", "chunk": "77d18b0ab1e882b1", "worker": "vm", "start": 280, "stop": 300}
+{"t": 1797867047.108, "event": "done", "chunk": "77d18b0ab1e882b1", "worker": "vm", "start": 280, "stop": 300, "seconds": 1.084}
+{"t": 1797867047.11, "event": "assigned", "chunk": "a98185ad2b6b3aef", "worker": "vm", "start": 300, "stop": 320}
+{"t": 1797867048.744, "event": "done", "chunk": "a98185ad2b6b3aef", "worker": "vm", "start": 300, "stop": 320, "seconds": 1.021}
+{"t": 1797867048.746, "event": "assigned", "chunk": "d55885a06bbffaa8", "worker": "vm", "start": 320, "stop": 340}
+{"t": 1797867050.502, "event": "done", "chunk": "d55885a06bbffaa8", "worker": "vm", "start": 320, "stop": 340, "seconds": 1.101}
+{"t": 1797867050.504, "event": "assigned", "chunk": "e2a5f116d0fc5321", "worker": "vm", "start": 340, "stop": 360}
+{"t": 1797867052.199, "event": "done", "chunk": "e2a5f116d0fc5321", "worker": "vm", "start": 340, "stop": 360, "seconds": 1.076}
+{"t": 1797867052.201, "event": "assigned", "chunk": "a6b780008e332d03", "worker": "vm", "start": 360, "stop": 380}
+{"t": 1797867053.779, "event": "done", "chunk": "a6b780008e332d03", "worker": "vm", "start": 360, "stop": 380, "seconds": 1.004}
+{"t": 1797867053.78, "event": "assigned", "chunk": "7db05f13df3243c0", "worker": "vm", "start": 380, "stop": 400}
+{"t": 1797867055.521, "event": "done", "chunk": "7db05f13df3243c0", "worker": "vm", "start": 380, "stop": 400, "seconds": 1.111}
+{"t": 1797867055.522, "event": "assigned", "chunk": "c049d4cd78b2a716", "worker": "vm", "start": 400, "stop": 420}
+{"t": 1797867057.347, "event": "done", "chunk": "c049d4cd78b2a716", "worker": "vm", "start": 400, "stop": 420, "seconds": 1.186}
+{"t": 1797867057.349, "event": "assigned", "chunk": "f14671a47014c49e", "worker": "vm", "start": 420, "stop": 440}
+{"t": 1797867059.204, "event": "done", "chunk": "f14671a47014c49e", "worker": "vm", "start": 420, "stop": 440, "seconds": 1.197}
+{"t": 1797867059.206, "event": "assigned", "chunk": "48635dacaea9670d", "worker": "vm", "start": 440, "stop": 460}
+{"t": 1797867060.845, "event": "done", "chunk": "48635dacaea9670d", "worker": "vm", "start": 440, "stop": 460, "seconds": 1.0}
+{"t": 1797867060.848, "event": "assigned", "chunk": "bbef5dfdaff66fab", "worker": "vm", "start": 460, "stop": 480}
+{"t": 1797867062.496, "event": "done", "chunk": "bbef5dfdaff66fab", "worker": "vm", "start": 460, "stop": 480, "seconds": 1.043}
+{"t": 1797867062.497, "event": "assigned", "chunk": "1d262b29b960326b", "worker": "vm", "start": 480, "stop": 500}
+{"t": 1797867064.224, "event": "done", "chunk": "1d262b29b960326b", "worker": "vm", "start": 480, "stop": 500, "seconds": 1.096}
+{"t": 1797867064.226, "event": "assigned", "chunk": "39d305fadf8cb7fc", "worker": "vm", "start": 500, "stop": 520}
+{"t": 1797867065.965, "event": "done", "chunk": "39d305fadf8cb7fc", "worker": "vm", "start": 500, "stop": 520, "seconds": 1.062}
+{"t": 1797867065.966, "event": "assigned", "chunk": "cb622409bcbd0d89", "worker": "vm", "start": 520, "stop": 540}
+{"t": 1797867067.697, "event": "done", "chunk": "cb622409bcbd0d89", "worker": "vm", "start": 520, "stop": 540, "seconds": 1.13}
+{"t": 1797867067.699, "event": "assigned", "chunk": "cafc55f8d19a04df", "worker": "vm", "start": 540, "stop": 560}
+{"t": 1797867069.444, "event": "done", "chunk": "cafc55f8d19a04df", "worker": "vm", "start": 540, "stop": 560, "seconds": 1.114}
+{"t": 1797867069.446, "event": "assigned", "chunk": "1297be43291f5c08", "worker": "vm", "start": 560, "stop": 580}
+{"t": 1797867071.085, "event": "done", "chunk": "1297be43291f5c08", "worker": "vm", "start": 560, "stop": 580, "seconds": 1.013}
+{"t": 1797867071.087, "event": "assigned", "chunk": "24e1342db76c4fc0", "worker": "vm", "start": 580, "stop": 600}
+{"t": 1797867072.796, "event": "done", "chunk": "24e1342db76c4fc0", "worker": "vm", "start": 580, "stop": 600, "seconds": 1.083}
+{"t": 1797867072.798, "event": "assigned", "chunk": "35f61fd1b5111abe", "worker": "vm", "start": 600, "stop": 620}
+{"t": 1797867074.466, "event": "done", "chunk": "35f61fd1b5111abe", "worker": "vm", "start": 600, "stop": 620, "seconds": 1.029}
+{"t": 1797867074.467, "event": "assigned", "chunk": "0a5550df6f43eb35", "worker": "vm", "start": 620, "stop": 640}
+{"t": 1797867076.205, "event": "done", "chunk": "0a5550df6f43eb35", "worker": "vm", "start": 620, "stop": 640, "seconds": 1.124}
+{"t": 1797867076.207, "event": "assigned", "chunk": "f463735c6f1094d6", "worker": "vm", "start": 640, "stop": 660}
+{"t": 1797867077.945, "event": "done", "chunk": "f463735c6f1094d6", "worker": "vm", "start": 640, "stop": 660, "seconds": 1.057}
+{"t": 1797867077.947, "event": "assigned", "chunk": "8e62f454f18e23e5", "worker": "vm", "start": 660, "stop": 680}
+{"t": 1797867079.587, "event": "done", "chunk": "8e62f454f18e23e5", "worker": "vm", "start": 660, "stop": 680, "seconds": 0.993}
+{"t": 1797867079.588, "event": "assigned", "chunk": "12cc01ed7af56423", "worker": "vm", "start": 680, "stop": 700}
+{"t": 1797867081.223, "event": "done", "chunk": "12cc01ed7af56423", "worker": "vm", "start": 680, "stop": 700, "seconds": 1.023}
+{"t": 1797867081.225, "event": "assigned", "chunk": "bc1a05c7577b06aa", "worker": "vm", "start": 700, "stop": 720}
+{"t": 1797867083.167, "event": "done", "chunk": "bc1a05c7577b06aa", "worker": "vm", "start": 700, "stop": 720, "seconds": 1.042}
+{"t": 1797867083.169, "event": "assigned", "chunk": "f802d6e5f51aa004", "worker": "vm", "start": 720, "stop": 740}
+{"t": 1797867084.806, "event": "done", "chunk": "f802d6e5f51aa004", "worker": "vm", "start": 720, "stop": 740, "seconds": 1.017}
+{"t": 1797867084.808, "event": "assigned", "chunk": "a3aa53f72be3d338", "worker": "vm", "start": 740, "stop": 760}
+{"t": 1797867086.751, "event": "done", "chunk": "a3aa53f72be3d338", "worker": "vm", "start": 740, "stop": 760, "seconds": 1.037}
+{"t": 1797867086.753, "event": "assigned", "chunk": "9798f8bc1f2a17c6", "worker": "vm", "start": 760, "stop": 780}
+{"t": 1797867088.44, "event": "done", "chunk": "9798f8bc1f2a17c6", "worker": "vm", "start": 760, "stop": 780, "seconds": 1.046}
+{"t": 1797867088.442, "event": "assigned", "chunk": "a6c1fd0f1b8d2878", "worker": "vm", "start": 780, "stop": 800}
+{"t": 1797867090.131, "event": "done", "chunk": "a6c1fd0f1b8d2878", "worker": "vm", "start": 780, "stop": 800, "seconds": 1.042}
+{"t": 1797867090.134, "event": "assigned", "chunk": "3506d173fb4ea3b5", "worker": "vm", "start": 800, "stop": 820}
+{"t": 1797867091.872, "event": "done", "chunk": "3506d173fb4ea3b5", "worker": "vm", "start": 800, "stop": 820, "seconds": 1.061}
+{"t": 1797867091.874, "event": "assigned", "chunk": "42e3e9b06c098b95", "worker": "vm", "start": 820, "stop": 840}
+{"t": 1797867093.531, "event": "done", "chunk": "42e3e9b06c098b95", "worker": "vm", "start": 820, "stop": 840, "seconds": 1.029}
+{"t": 1797867093.532, "event": "assigned", "chunk": "1713b672c9c9fc7a", "worker": "vm", "start": 840, "stop": 860}
+{"t": 1797867095.251, "event": "done", "chunk": "1713b672c9c9fc7a", "worker": "vm", "start": 840, "stop": 860, "seconds": 1.035}
+{"t": 1797867095.253, "event": "assigned", "chunk": "bb9c71f79ee457cf", "worker": "vm", "start": 860, "stop": 880}
+{"t": 1797867096.98, "event": "done", "chunk": "bb9c71f79ee457cf", "worker": "vm", "start": 860, "stop": 880, "seconds": 1.141}
+{"t": 1797867096.982, "event": "assigned", "chunk": "c87dfa6f5d3cb3dc", "worker": "vm", "start": 880, "stop": 900}
+{"t": 1797867098.735, "event": "done", "chunk": "c87dfa6f5d3cb3dc", "worker": "vm", "start": 880, "stop": 900, "seconds": 1.109}
+{"t": 1797867098.737, "event": "assigned", "chunk": "0690e6cc09cc179a", "worker": "vm", "start": 900, "stop": 920}
+{"t": 1797867100.473, "event": "done", "chunk": "0690e6cc09cc179a", "worker": "vm", "start": 900, "stop": 920, "seconds": 1.045}
+{"t": 1797867100.475, "event": "assigned", "chunk": "88909cd05cbe712e", "worker": "vm", "start": 920, "stop": 940}
+{"t": 1797867102.252, "event": "done", "chunk": "88909cd05cbe712e", "worker": "vm", "start": 920, "stop": 940, "seconds": 1.164}
+{"t": 1797867102.254, "event": "assigned", "chunk": "d3086ef3de066654", "worker": "vm", "start": 940, "stop": 960}
+{"t": 1797867103.947, "event": "done", "chunk": "d3086ef3de066654", "worker": "vm", "start": 940, "stop": 960, "seconds": 1.118}
+{"t": 1797867103.948, "event": "assigned", "chunk": "dcc48d65cf95552f", "worker": "vm", "start": 960, "stop": 980}
+{"t": 1797867105.696, "event": "done", "chunk": "dcc48d65cf95552f", "worker": "vm", "start": 960, "stop": 980, "seconds": 1.024}
+{"t": 1797867105.697, "event": "assigned", "chunk": "98fff8f6b8ef57cd", "worker": "vm", "start": 980, "stop": 1000}
+{"t": 1797867107.438, "event": "done", "chunk": "98fff8f6b8ef57cd", "worker": "vm", "start": 980, "stop": 1000, "seconds": 1.058}
+{"t": 1797867107.44, "event": "assigned", "chunk": "bcd98f4de57d54bc", "worker": "vm", "start": 1000, "stop": 1020}
+{"t": 1797867109.048, "event": "done", "chunk": "bcd98f4de57d54bc", "worker": "vm", "start": 1000, "stop": 1020, "seconds": 1.001}
+{"t": 1797867109.049, "event": "assigned", "chunk": "ecf5b5cd4b1f49c4", "worker": "vm", "start": 1020, "stop": 1040}
+{"t": 1797867110.713, "event": "done", "chunk": "ecf5b5cd4b1f49c4", "worker": "vm", "start": 1020, "stop": 1040, "seconds": 1.002}
+{"t": 1797867110.715, "event": "assigned", "chunk": "ab2b51538e4b2cce", "worker": "vm", "start": 1040, "stop": 1060}
+{"t": 1797867112.454, "event": "done", "chunk": "ab2b51538e4b2cce", "worker": "vm", "start": 1040, "stop": 1060, "seconds": 1.038}
+{"t": 1797867112.456, "event": "assigned", "chunk": "e849c0c3c49c2a0e", "worker": "vm", "start": 1060, "stop": 1080}
+{"t": 1797867114.153, "event": "done", "chunk": "e849c0c3c49c2a0e", "worker": "vm", "start": 1060, "stop": 1080, "seconds": 1.075}
+{"t": 1797867114.155, "event": "assigned", "chunk": "7189fc09d4ff8bbb", "worker": "vm", "start": 1080, "stop": 1100}
+{"t": 1797867116.038, "event": "done", "chunk": "7189fc09d4ff8bbb", "worker": "vm", "start": 1080, "stop": 1100, "seconds": 1.227}
+{"t": 1797867116.04, "event": "assigned", "chunk": "507c1fc0fe9efc27", "worker": "vm", "start": 1100, "stop": 1120}
+{"t": 1797867117.778, "event": "done", "chunk": "507c1fc0fe9efc27", "worker": "vm", "start": 1100, "stop": 1120, "seconds": 1.038}
+{"t": 1797867117.78, "event": "assigned", "chunk": "7b14c168ae7d0fd0", "worker": "vm", "start": 1120, "stop": 1140}
+{"t": 1797867119.52, "event": "done", "chunk": "7b14c168ae7d0fd0", "worker": "vm", "start": 1120, "stop": 1140, "seconds": 1.089}
+{"t": 1797867119.522, "event": "assigned", "chunk": "5c807fd786887cf9", "worker": "vm", "start": 1140, "stop": 1160}
+{"t": 1797867121.261, "event": "done", "chunk": "5c807fd786887cf9", "worker": "vm", "start": 1140, "stop": 1160, "seconds": 1.098}
+{"t": 1797867121.263, "event": "assigned", "chunk": "d55e299a46cd7d8d", "worker": "vm", "start": 1160, "stop": 1180}
+{"t": 1797867123.002, "event": "done", "chunk": "d55e299a46cd7d8d", "worker": "vm", "start": 1160, "stop": 1180, "seconds": 1.086}
+{"t": 1797867123.004, "event": "assigned", "chunk": "8413ed706dce4c92", "worker": "vm", "start": 1180, "stop": 1200}
+{"t": 1797867124.744, "event": "done", "chunk": "8413ed706dce4c92", "worker": "vm", "start": 1180, "stop": 1200, "seconds": 1.085}
+{"t": 1797867124.745, "event": "assigned", "chunk": "ee92aec4418d014a", "worker": "vm", "start": 1200, "stop": 1220}
+{"t": 1797867126.381, "event": "done", "chunk": "ee92aec4418d014a", "worker": "vm", "start": 1200, "stop": 1220, "seconds": 1.007}
+{"t": 1797867126.383, "event": "assigned", "chunk": "17f333e743eb2814", "worker": "vm", "start": 1220, "stop": 1240}
+{"t": 1797867128.128, "event": "done", "chunk": "17f333e743eb2814", "worker": "vm", "start": 1220, "stop": 1240, "seconds": 1.101}
+{"t": 1797867128.13, "event": "assigned", "chunk": "4a74c544eef257aa", "worker": "vm", "start": 1240, "stop": 1260}
+{"t": 1797867129.864, "event": "done", "chunk": "4a74c544eef257aa", "worker": "vm", "start": 1240, "stop": 1260, "seconds": 1.046}
+{"t": 1797867129.866, "event": "assigned", "chunk": "15a13d93ddde2006", "worker": "vm", "start": 1260, "stop": 1280}
+{"t": 1797867132.547, "event": "done", "chunk": "15a13d93ddde2006", "worker": "vm", "start": 1260, "stop": 1280, "seconds": 1.04}
+{"t": 1797867132.553, "event": "assigned", "chunk": "3019043bc33a2d90", "worker": "vm", "start": 1280, "stop": 1300}
+{"t": 1797867134.266, "event": "done", "chunk": "3019043bc33a2d90", "worker": "vm", "start": 1280, "stop": 1300, "seconds": 1.055}
+{"t": 1797867134.268, "event": "assigned", "chunk": "73e9e8c090917e10", "worker": "vm", "start": 1300, "stop": 1320}
+{"t": 1797867136.006, "event": "done", "chunk": "73e9e8c090917e10", "worker": "vm", "start": 1300, "stop": 1320, "seconds": 1.061}
+{"t": 1797867136.007, "event": "assigned", "chunk": "28190539fccfa1ae", "worker": "vm", "start": 1320, "stop": 1340}
+{"t": 1797867137.667, "event": "done", "chunk": "28190539fccfa1ae", "worker": "vm", "start": 1320, "stop": 1340, "seconds": 1.081}
+{"t": 1797867137.669, "event": "assigned", "chunk": "95f202950acc13b8", "worker": "vm", "start": 1340, "stop": 1360}
+{"t": 1797867139.386, "event": "done", "chunk": "95f202950acc13b8", "worker": "vm", "start": 1340, "stop": 1360, "seconds": 1.088}
+{"t": 1797867139.388, "event": "assigned", "chunk": "b0fc8e338a2fe027", "worker": "vm", "start": 1360, "stop": 1380}
+{"t": 1797867141.128, "event": "done", "chunk": "b0fc8e338a2fe027", "worker": "vm", "start": 1360, "stop": 1380, "seconds": 1.091}
+{"t": 1797867141.129, "event": "assigned", "chunk": "8b5c274898ec7854", "worker": "vm", "start": 1380, "stop": 1400}
+{"t": 1797867142.827, "event": "done", "chunk": "8b5c274898ec7854", "worker": "vm", "start": 1380, "stop": 1400, "seconds": 1.074}
+{"t": 1797867142.829, "event": "assigned", "chunk": "73456ee271022cad", "worker": "vm", "start": 1400, "stop": 1420}
+{"t": 1797867144.886, "event": "done", "chunk": "73456ee271022cad", "worker": "vm", "start": 1400, "stop": 1420, "seconds": 1.153}
+{"t": 1797867144.887, "event": "assigned", "chunk": "0b4dd9303b68f6e2", "worker": "vm", "start": 1420, "stop": 1440}
+{"t": 1797867146.652, "event": "done", "chunk": "0b4dd9303b68f6e2", "worker": "vm", "start": 1420, "stop": 1440, "seconds": 1.138}
+{"t": 1797867146.654, "event": "assigned", "chunk": "041b96a4204ba774", "worker": "vm", "start": 1440, "stop": 1460}
+{"t": 1797867148.397, "event": "done", "chunk": "041b96a4204ba774", "worker": "vm", "start": 1440, "stop": 1460, "seconds": 1.077}
+{"t": 1797867148.399, "event": "assigned", "chunk": "0dd8ea3b3a4c4413", "worker": "vm", "start": 1460, "stop": 1480}
+{"t": 1797867150.242, "event": "done", "chunk": "0dd8ea3b3a4c4413", "worker": "vm", "start": 1460, "stop": 1480, "seconds": 1.158}
+{"t": 1797867150.242, "event": "assigned", "chunk": "637bfa90387d5ca3", "worker": "vm", "start": 1480, "stop": 1500}
+{"t": 1797867151.966, "event": "done", "chunk": "637bfa90387d5ca3", "worker": "vm", "start": 1480, "stop": 1500, "seconds": 1.089}
+{"t": 1797867151.968, "event": "assigned", "chunk": "b13524b5442bae87", "worker": "vm", "start": 1500, "stop": 1520}
+{"t": 1797867153.722, "event": "done", "chunk": "b13524b5442bae87", "worker": "vm", "start": 1500, "stop": 1520, "seconds": 1.042}
+{"t": 1797867153.723, "event": "assigned", "chunk": "bc0066d166a7c8a4", "worker": "vm", "start": 1520, "stop": 1540}
+{"t": 1797867155.463, "event": "done", "chunk": "bc0066d166a7c8a4", "worker": "vm", "start": 1520, "stop": 1540, "seconds": 1.05}
+{"t": 1797867155.465, "event": "assigned", "chunk": "f1f9191072bffa3f", "worker": "vm", "start": 1540, "stop": 1560}
+{"t": 1797867157.164, "event": "done", "chunk": "f1f9191072bffa3f", "worker": "vm", "start": 1540, "stop": 1560, "seconds": 1.071}
+{"t": 1797867157.166, "event": "assigned", "chunk": "51a8223265022694", "worker": "vm", "start": 1560, "stop": 1580}
+{"t": 1797867158.944, "event": "done", "chunk": "51a8223265022694", "worker": "vm", "start": 1560, "stop": 1580, "seconds": 1.057}
+{"t": 1797867158.946, "event": "assigned", "chunk": "bf69bd02b2bdae7e", "worker": "vm", "start": 1580, "stop": 1600}
+{"t": 1797867160.685, "event": "done", "chunk": "bf69bd02b2bdae7e", "worker": "vm", "start": 1580, "stop": 1600, "seconds": 1.077}
+{"t": 1797867160.687, "event": "assigned", "chunk": "59e9d5791ac79980", "worker": "vm", "start": 1600, "stop": 1620}
+{"t": 1797867162.427, "event": "done", "chunk": "59e9d5791ac79980", "worker": "vm", "start": 1600, "stop": 1620, "seconds": 1.108}
+{"t": 1797867162.429, "event": "assigned", "chunk": "9681aa6810d543f7", "worker": "vm", "start": 1620, "stop": 1640}
+{"t": 1797867165.191, "event": "done", "chunk": "9681aa6810d543f7", "worker": "vm", "start": 1620, "stop": 1640, "seconds": 1.068}
+{"t": 1797867165.193, "event": "assigned", "chunk": "775bb291b2dc9b1f", "worker": "vm", "start": 1640, "stop": 1660}
+{"t": 1797867166.931, "event": "done", "chunk": "775bb291b2dc9b1f", "worker": "vm", "start": 1640, "stop": 1660, "seconds": 1.084}
+{"t": 1797867166.933, "event": "assigned", "chunk": "0ee0b9173eb5cd77", "worker": "vm", "start": 1660, "stop": 1680}
+{"t": 1797867168.645, "event": "done", "chunk": "0ee0b9173eb5cd77", "worker": "vm", "start": 1660, "stop": 1680, "seconds": 1.046}
+{"t": 1797867168.647, "event": "assigned", "chunk": "ade7307a85a93a03", "worker": "vm", "start": 1680, "stop": 1700}
+{"t": 1797867170.31, "event": "done", "chunk": "ade7307a85a93a03", "worker": "vm", "start": 1680, "stop": 1700, "seconds": 1.001}
+{"t": 1797867170.311, "event": "assigned", "chunk": "0564eacb8e9d992e", "worker": "vm", "start": 1700, "stop": 1720}
+{"t": 1797867172.051, "event": "done", "chunk": "0564eacb8e9d992e", "worker": "vm", "start": 1700, "stop": 1720, "seconds": 1.045}
+{"t": 1797867172.053, "event": "assigned", "chunk": "c043fac110c38a47", "worker": "vm", "start": 1720, "stop": 1740}
+{"t": 1797867173.793, "event": "done", "chunk": "c043fac110c38a47", "worker": "vm", "start": 1720, "stop": 1740, "seconds": 1.081}
+{"t": 1797867173.795, "event": "assigned", "chunk": "4a3465becd903482", "worker": "vm", "start": 1740, "stop": 1760}
+{"t": 1797867175.575, "event": "done", "chunk": "4a3465becd903482", "worker": "vm", "start": 1740, "stop": 1760, "seconds": 1.116}
+{"t": 1797867175.576, "event": "assigned", "chunk": "08d25ff25ef85d20", "worker": "vm", "start": 1760, "stop": 1780}
+{"t": 1797867177.378, "event": "done", "chunk": "08d25ff25ef85d20", "worker": "vm", "start": 1760, "stop": 1780, "seconds": 1.188}
+{"t": 1797867177.379, "event": "assigned", "chunk": "3e89d071c024fd77", "worker": "vm", "start": 1780, "stop": 1800}
+{"t": 1797867179.322, "event": "done", "chunk": "3e89d071c024fd77", "worker": "vm", "start": 1780, "stop": 1800, "seconds": 1.083}
+{"t": 1797867179.324, "event": "assigned", "chunk": "fefbbf65c3248641", "worker": "vm", "start": 1800, "stop": 1820}
+{"t": 1797867181.165, "event": "done", "chunk": "fefbbf65c3248641", "worker": "vm", "start": 1800, "stop": 1820, "seconds": 1.228}
+{"t": 1797867181.167, "event": "assigned", "chunk": "022e712614d18019", "worker": "vm", "start": 1820, "stop": 1840}
+{"t": 1797867183.008, "event": "done", "chunk": "022e712614d18019", "worker": "vm", "start": 1820, "stop": 1840, "seconds": 1.183}
+{"t": 1797867183.01, "event": "assigned", "chunk": "7f51b521c04543e8", "worker": "vm", "start": 1840, "stop": 1860}
+{"t": 1797867184.749, "event": "done", "chunk": "7f51b521c04543e8", "worker": "vm", "start": 1840, "stop": 1860, "seconds": 1.087}
+{"t": 1797867184.751, "event": "assigned", "chunk": "7177454473dcfa3e", "worker": "vm", "start": 1860, "stop": 1880}
+{"t": 1797867186.797, "event": "done", "chunk": "7177454473dcfa3e", "worker": "vm", "start": 1860, "stop": 1880, "seconds": 1.156}
+{"t": 1797867186.799, "event": "assigned", "chunk": "997912818ce3911d", "worker": "vm", "start": 1880, "stop": 1900}
+{"t": 1797867188.537, "event": "done", "chunk": "997912818ce3911d", "worker": "vm", "start": 1880, "stop": 1900, "seconds": 1.091}
+{"t": 1797867188.539, "event": "assigned", "chunk": "cdddaddde3eaa278", "worker": "vm", "start": 1900, "stop": 1920}
+{"t": 1797867190.307, "event": "done", "chunk": "cdddaddde3eaa278", "worker": "vm", "start": 1900, "stop": 1920, "seconds": 1.148}
+{"t": 1797867190.309, "event": "assigned", "chunk": "78045acc89059b92", "worker": "vm", "start": 1920, "stop": 1940}
+{"t": 1797867192.122, "event": "done", "chunk": "78045acc89059b92", "worker": "vm", "start": 1920, "stop": 1940, "seconds": 1.195}
+{"t": 1797867192.124, "event": "assigned", "chunk": "711e8e52e2719140", "worker": "vm", "start": 1940, "stop": 1960}
+{"t": 1797867193.862, "event": "done", "chunk": "711e8e52e2719140", "worker": "vm", "start": 1940, "stop": 1960, "seconds": 1.129}
+{"t": 1797867193.864, "event": "assigned", "chunk": "f140c1dec6c66601", "worker": "vm", "start": 1960, "stop": 1980}
+{"t": 1797867195.712, "event": "done", "chunk": "f140c1dec6c66601", "worker": "vm", "start": 1960, "stop": 1980, "seconds": 1.192}
+{"t": 1797867195.714, "event": "assigned", "chunk": "5c71546ba894f4e9", "worker": "vm", "start": 1980, "stop": 2000}
+{"t": 1797867197.447, "event": "done", "chunk": "5c71546ba894f4e9", "worker": "vm", "start": 1980, "stop": 2000, "seconds": 1.116}
+{"t": 1797867197.49, "event": "finished", "seconds": 176.86, "total": 772560581, "elements": {"vm": 2000}}

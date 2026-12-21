@@ -1,0 +1,27 @@
+{
+  "D01": {
+    "sha256": "b9eaa3c8c184ba7ecbe161f8774c1dbfbc554450341283bd4acc7245c335654f",
+    "size": 29,
+    "version": 1
+  },
+  "D02": {
+    "sha256": "8cf58ecea11c29e39c44ef2110b7a2b1cc4416a0ef6bc63e50db99586734ec63",
+    "size": 18,
+    "version": 2
+  },
+  "D03": {
+    "sha256": "da24ef38320c427112965038332eff9b600eb0afbf3c9c2917440060283fddc9",
+    "size": 25,
+    "version": 1
+  },
+  "D04": {
+    "sha256": "92cdcef000f8a482f8c4c91d896647c618f6847b27dae65350af65a710bcaa43",
+    "size": 24,
+    "version": 1
+  },
+  "OWN01": {
+    "sha256": "f99b53108871020d8b7ff9a0ddbf5d3c18966e70ac745161033253430dddb717",
+    "size": 28,
+    "version": 1
+  }
+}

@@ -1,0 +1,1011 @@
+{
+ "job": {
+  "start": 0,
+  "stop": 2000,
+  "seed": "pzc-partia",
+  "iterations": 200000
+ },
+ "chunk_size": 20,
+ "chunks": {
+  "b2dfd8ee10d8ca55": {
+   "id": "b2dfd8ee10d8ca55",
+   "start": 0,
+   "stop": 20,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 129839948,
+   "worker": "local"
+  },
+  "a0163f0506beff25": {
+   "id": "a0163f0506beff25",
+   "start": 20,
+   "stop": 40,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 248554571,
+   "worker": "vm"
+  },
+  "5d2b5be32423453a": {
+   "id": "5d2b5be32423453a",
+   "start": 40,
+   "stop": 60,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 133565501,
+   "worker": "local"
+  },
+  "ac693a00ae28a4cc": {
+   "id": "ac693a00ae28a4cc",
+   "start": 60,
+   "stop": 80,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 2658154,
+   "worker": "local"
+  },
+  "599942689944264b": {
+   "id": "599942689944264b",
+   "start": 80,
+   "stop": 100,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 954448615,
+   "worker": "vm"
+  },
+  "6565e5a6cba24da0": {
+   "id": "6565e5a6cba24da0",
+   "start": 100,
+   "stop": 120,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 715634921,
+   "worker": "local"
+  },
+  "486f6c5fd9b0928e": {
+   "id": "486f6c5fd9b0928e",
+   "start": 120,
+   "stop": 140,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 825202094,
+   "worker": "local"
+  },
+  "a9dcdaf83d2dbfd1": {
+   "id": "a9dcdaf83d2dbfd1",
+   "start": 140,
+   "stop": 160,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 246705663,
+   "worker": "vm"
+  },
+  "dc3eaffd17da0151": {
+   "id": "dc3eaffd17da0151",
+   "start": 160,
+   "stop": 180,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 42340672,
+   "worker": "local"
+  },
+  "ddb6ce122db9f8a8": {
+   "id": "ddb6ce122db9f8a8",
+   "start": 180,
+   "stop": 200,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 176041569,
+   "worker": "local"
+  },
+  "2cf561fe9140135c": {
+   "id": "2cf561fe9140135c",
+   "start": 200,
+   "stop": 220,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 551578823,
+   "worker": "vm"
+  },
+  "621b6a8bb4781b3b": {
+   "id": "621b6a8bb4781b3b",
+   "start": 220,
+   "stop": 240,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 605210073,
+   "worker": "local"
+  },
+  "eae6ee2f3580a785": {
+   "id": "eae6ee2f3580a785",
+   "start": 240,
+   "stop": 260,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 4650036,
+   "worker": "local"
+  },
+  "dcecc0bd6157b918": {
+   "id": "dcecc0bd6157b918",
+   "start": 260,
+   "stop": 280,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 221247476,
+   "worker": "local"
+  },
+  "77d18b0ab1e882b1": {
+   "id": "77d18b0ab1e882b1",
+   "start": 280,
+   "stop": 300,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 730464631,
+   "worker": "vm"
+  },
+  "a98185ad2b6b3aef": {
+   "id": "a98185ad2b6b3aef",
+   "start": 300,
+   "stop": 320,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 705003250,
+   "worker": "local"
+  },
+  "d55885a06bbffaa8": {
+   "id": "d55885a06bbffaa8",
+   "start": 320,
+   "stop": 340,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 954157099,
+   "worker": "local"
+  },
+  "e2a5f116d0fc5321": {
+   "id": "e2a5f116d0fc5321",
+   "start": 340,
+   "stop": 360,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 605828706,
+   "worker": "vm"
+  },
+  "a6b780008e332d03": {
+   "id": "a6b780008e332d03",
+   "start": 360,
+   "stop": 380,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 385519807,
+   "worker": "local"
+  },
+  "7db05f13df3243c0": {
+   "id": "7db05f13df3243c0",
+   "start": 380,
+   "stop": 400,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 310896798,
+   "worker": "local"
+  },
+  "c049d4cd78b2a716": {
+   "id": "c049d4cd78b2a716",
+   "start": 400,
+   "stop": 420,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 657891839,
+   "worker": "vm"
+  },
+  "f14671a47014c49e": {
+   "id": "f14671a47014c49e",
+   "start": 420,
+   "stop": 440,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 171936079,
+   "worker": "local"
+  },
+  "48635dacaea9670d": {
+   "id": "48635dacaea9670d",
+   "start": 440,
+   "stop": 460,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 686619443,
+   "worker": "local"
+  },
+  "bbef5dfdaff66fab": {
+   "id": "bbef5dfdaff66fab",
+   "start": 460,
+   "stop": 480,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 878075801,
+   "worker": "local"
+  },
+  "1d262b29b960326b": {
+   "id": "1d262b29b960326b",
+   "start": 480,
+   "stop": 500,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 136545635,
+   "worker": "vm"
+  },
+  "39d305fadf8cb7fc": {
+   "id": "39d305fadf8cb7fc",
+   "start": 500,
+   "stop": 520,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 957168037,
+   "worker": "local"
+  },
+  "cb622409bcbd0d89": {
+   "id": "cb622409bcbd0d89",
+   "start": 520,
+   "stop": 540,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 277679350,
+   "worker": "local"
+  },
+  "cafc55f8d19a04df": {
+   "id": "cafc55f8d19a04df",
+   "start": 540,
+   "stop": 560,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 199338500,
+   "worker": "vm"
+  },
+  "1297be43291f5c08": {
+   "id": "1297be43291f5c08",
+   "start": 560,
+   "stop": 580,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 171173933,
+   "worker": "local"
+  },
+  "24e1342db76c4fc0": {
+   "id": "24e1342db76c4fc0",
+   "start": 580,
+   "stop": 600,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 390145206,
+   "worker": "local"
+  },
+  "35f61fd1b5111abe": {
+   "id": "35f61fd1b5111abe",
+   "start": 600,
+   "stop": 620,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 614760431,
+   "worker": "vm"
+  },
+  "0a5550df6f43eb35": {
+   "id": "0a5550df6f43eb35",
+   "start": 620,
+   "stop": 640,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 884095214,
+   "worker": "local"
+  },
+  "f463735c6f1094d6": {
+   "id": "f463735c6f1094d6",
+   "start": 640,
+   "stop": 660,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 611477425,
+   "worker": "local"
+  },
+  "8e62f454f18e23e5": {
+   "id": "8e62f454f18e23e5",
+   "start": 660,
+   "stop": 680,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 191848057,
+   "worker": "vm"
+  },
+  "12cc01ed7af56423": {
+   "id": "12cc01ed7af56423",
+   "start": 680,
+   "stop": 700,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 553237631,
+   "worker": "local"
+  },
+  "bc1a05c7577b06aa": {
+   "id": "bc1a05c7577b06aa",
+   "start": 700,
+   "stop": 720,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 214061309,
+   "worker": "local"
+  },
+  "f802d6e5f51aa004": {
+   "id": "f802d6e5f51aa004",
+   "start": 720,
+   "stop": 740,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 800517955,
+   "worker": "local"
+  },
+  "a3aa53f72be3d338": {
+   "id": "a3aa53f72be3d338",
+   "start": 740,
+   "stop": 760,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 952752648,
+   "worker": "vm"
+  },
+  "9798f8bc1f2a17c6": {
+   "id": "9798f8bc1f2a17c6",
+   "start": 760,
+   "stop": 780,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 160321124,
+   "worker": "local"
+  },
+  "a6c1fd0f1b8d2878": {
+   "id": "a6c1fd0f1b8d2878",
+   "start": 780,
+   "stop": 800,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 545038610,
+   "worker": "local"
+  },
+  "3506d173fb4ea3b5": {
+   "id": "3506d173fb4ea3b5",
+   "start": 800,
+   "stop": 820,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 131480857,
+   "worker": "vm"
+  },
+  "42e3e9b06c098b95": {
+   "id": "42e3e9b06c098b95",
+   "start": 820,
+   "stop": 840,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 175174391,
+   "worker": "local"
+  },
+  "1713b672c9c9fc7a": {
+   "id": "1713b672c9c9fc7a",
+   "start": 840,
+   "stop": 860,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 618529448,
+   "worker": "local"
+  },
+  "bb9c71f79ee457cf": {
+   "id": "bb9c71f79ee457cf",
+   "start": 860,
+   "stop": 880,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 896690936,
+   "worker": "vm"
+  },
+  "c87dfa6f5d3cb3dc": {
+   "id": "c87dfa6f5d3cb3dc",
+   "start": 880,
+   "stop": 900,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 681359017,
+   "worker": "local"
+  },
+  "0690e6cc09cc179a": {
+   "id": "0690e6cc09cc179a",
+   "start": 900,
+   "stop": 920,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 29935712,
+   "worker": "local"
+  },
+  "88909cd05cbe712e": {
+   "id": "88909cd05cbe712e",
+   "start": 920,
+   "stop": 940,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 656814579,
+   "worker": "local"
+  },
+  "d3086ef3de066654": {
+   "id": "d3086ef3de066654",
+   "start": 940,
+   "stop": 960,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 918326834,
+   "worker": "vm"
+  },
+  "dcc48d65cf95552f": {
+   "id": "dcc48d65cf95552f",
+   "start": 960,
+   "stop": 980,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 297430836,
+   "worker": "local"
+  },
+  "98fff8f6b8ef57cd": {
+   "id": "98fff8f6b8ef57cd",
+   "start": 980,
+   "stop": 1000,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 197064532,
+   "worker": "local"
+  },
+  "bcd98f4de57d54bc": {
+   "id": "bcd98f4de57d54bc",
+   "start": 1000,
+   "stop": 1020,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 952499540,
+   "worker": "vm"
+  },
+  "ecf5b5cd4b1f49c4": {
+   "id": "ecf5b5cd4b1f49c4",
+   "start": 1020,
+   "stop": 1040,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 66242028,
+   "worker": "local"
+  },
+  "ab2b51538e4b2cce": {
+   "id": "ab2b51538e4b2cce",
+   "start": 1040,
+   "stop": 1060,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 248402027,
+   "worker": "local"
+  },
+  "e849c0c3c49c2a0e": {
+   "id": "e849c0c3c49c2a0e",
+   "start": 1060,
+   "stop": 1080,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 913143577,
+   "worker": "vm"
+  },
+  "7189fc09d4ff8bbb": {
+   "id": "7189fc09d4ff8bbb",
+   "start": 1080,
+   "stop": 1100,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 545812234,
+   "worker": "local"
+  },
+  "507c1fc0fe9efc27": {
+   "id": "507c1fc0fe9efc27",
+   "start": 1100,
+   "stop": 1120,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 330583003,
+   "worker": "local"
+  },
+  "7b14c168ae7d0fd0": {
+   "id": "7b14c168ae7d0fd0",
+   "start": 1120,
+   "stop": 1140,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 165868815,
+   "worker": "vm"
+  },
+  "5c807fd786887cf9": {
+   "id": "5c807fd786887cf9",
+   "start": 1140,
+   "stop": 1160,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 447036973,
+   "worker": "local"
+  },
+  "d55e299a46cd7d8d": {
+   "id": "d55e299a46cd7d8d",
+   "start": 1160,
+   "stop": 1180,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 939639333,
+   "worker": "local"
+  },
+  "8413ed706dce4c92": {
+   "id": "8413ed706dce4c92",
+   "start": 1180,
+   "stop": 1200,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 836305678,
+   "worker": "local"
+  },
+  "ee92aec4418d014a": {
+   "id": "ee92aec4418d014a",
+   "start": 1200,
+   "stop": 1220,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 532866636,
+   "worker": "vm"
+  },
+  "17f333e743eb2814": {
+   "id": "17f333e743eb2814",
+   "start": 1220,
+   "stop": 1240,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 830398363,
+   "worker": "local"
+  },
+  "4a74c544eef257aa": {
+   "id": "4a74c544eef257aa",
+   "start": 1240,
+   "stop": 1260,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 205070766,
+   "worker": "local"
+  },
+  "15a13d93ddde2006": {
+   "id": "15a13d93ddde2006",
+   "start": 1260,
+   "stop": 1280,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 863327230,
+   "worker": "local"
+  },
+  "3019043bc33a2d90": {
+   "id": "3019043bc33a2d90",
+   "start": 1280,
+   "stop": 1300,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 824355117,
+   "worker": "vm"
+  },
+  "73e9e8c090917e10": {
+   "id": "73e9e8c090917e10",
+   "start": 1300,
+   "stop": 1320,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 611207418,
+   "worker": "local"
+  },
+  "28190539fccfa1ae": {
+   "id": "28190539fccfa1ae",
+   "start": 1320,
+   "stop": 1340,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 553332573,
+   "worker": "local"
+  },
+  "95f202950acc13b8": {
+   "id": "95f202950acc13b8",
+   "start": 1340,
+   "stop": 1360,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 670227307,
+   "worker": "local"
+  },
+  "b0fc8e338a2fe027": {
+   "id": "b0fc8e338a2fe027",
+   "start": 1360,
+   "stop": 1380,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 602442167,
+   "worker": "vm"
+  },
+  "8b5c274898ec7854": {
+   "id": "8b5c274898ec7854",
+   "start": 1380,
+   "stop": 1400,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 851626800,
+   "worker": "local"
+  },
+  "73456ee271022cad": {
+   "id": "73456ee271022cad",
+   "start": 1400,
+   "stop": 1420,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 204831837,
+   "worker": "local"
+  },
+  "0b4dd9303b68f6e2": {
+   "id": "0b4dd9303b68f6e2",
+   "start": 1420,
+   "stop": 1440,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 40791026,
+   "worker": "vm"
+  },
+  "041b96a4204ba774": {
+   "id": "041b96a4204ba774",
+   "start": 1440,
+   "stop": 1460,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 345962291,
+   "worker": "local"
+  },
+  "0dd8ea3b3a4c4413": {
+   "id": "0dd8ea3b3a4c4413",
+   "start": 1460,
+   "stop": 1480,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 23146180,
+   "worker": "local"
+  },
+  "637bfa90387d5ca3": {
+   "id": "637bfa90387d5ca3",
+   "start": 1480,
+   "stop": 1500,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 444884767,
+   "worker": "vm"
+  },
+  "b13524b5442bae87": {
+   "id": "b13524b5442bae87",
+   "start": 1500,
+   "stop": 1520,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 338332767,
+   "worker": "local"
+  },
+  "bc0066d166a7c8a4": {
+   "id": "bc0066d166a7c8a4",
+   "start": 1520,
+   "stop": 1540,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 418697012,
+   "worker": "local"
+  },
+  "f1f9191072bffa3f": {
+   "id": "f1f9191072bffa3f",
+   "start": 1540,
+   "stop": 1560,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 421910199,
+   "worker": "local"
+  },
+  "51a8223265022694": {
+   "id": "51a8223265022694",
+   "start": 1560,
+   "stop": 1580,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 150344034,
+   "worker": "vm"
+  },
+  "bf69bd02b2bdae7e": {
+   "id": "bf69bd02b2bdae7e",
+   "start": 1580,
+   "stop": 1600,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 771380218,
+   "worker": "local"
+  },
+  "59e9d5791ac79980": {
+   "id": "59e9d5791ac79980",
+   "start": 1600,
+   "stop": 1620,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 427867296,
+   "worker": "local"
+  },
+  "9681aa6810d543f7": {
+   "id": "9681aa6810d543f7",
+   "start": 1620,
+   "stop": 1640,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 821427214,
+   "worker": "vm"
+  },
+  "775bb291b2dc9b1f": {
+   "id": "775bb291b2dc9b1f",
+   "start": 1640,
+   "stop": 1660,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 608660182,
+   "worker": "local"
+  },
+  "0ee0b9173eb5cd77": {
+   "id": "0ee0b9173eb5cd77",
+   "start": 1660,
+   "stop": 1680,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 435947879,
+   "worker": "local"
+  },
+  "ade7307a85a93a03": {
+   "id": "ade7307a85a93a03",
+   "start": 1680,
+   "stop": 1700,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 294458658,
+   "worker": "vm"
+  },
+  "0564eacb8e9d992e": {
+   "id": "0564eacb8e9d992e",
+   "start": 1700,
+   "stop": 1720,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 389897031,
+   "worker": "local"
+  },
+  "c043fac110c38a47": {
+   "id": "c043fac110c38a47",
+   "start": 1720,
+   "stop": 1740,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 33804243,
+   "worker": "local"
+  },
+  "4a3465becd903482": {
+   "id": "4a3465becd903482",
+   "start": 1740,
+   "stop": 1760,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 195447618,
+   "worker": "vm"
+  },
+  "08d25ff25ef85d20": {
+   "id": "08d25ff25ef85d20",
+   "start": 1760,
+   "stop": 1780,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 691123403,
+   "worker": "local"
+  },
+  "3e89d071c024fd77": {
+   "id": "3e89d071c024fd77",
+   "start": 1780,
+   "stop": 1800,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 110566594,
+   "worker": "local"
+  },
+  "fefbbf65c3248641": {
+   "id": "fefbbf65c3248641",
+   "start": 1800,
+   "stop": 1820,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 195488646,
+   "worker": "local"
+  },
+  "022e712614d18019": {
+   "id": "022e712614d18019",
+   "start": 1820,
+   "stop": 1840,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 668397634,
+   "worker": "vm"
+  },
+  "7f51b521c04543e8": {
+   "id": "7f51b521c04543e8",
+   "start": 1840,
+   "stop": 1860,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 868108207,
+   "worker": "local"
+  },
+  "7177454473dcfa3e": {
+   "id": "7177454473dcfa3e",
+   "start": 1860,
+   "stop": 1880,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 905294153,
+   "worker": "local"
+  },
+  "997912818ce3911d": {
+   "id": "997912818ce3911d",
+   "start": 1880,
+   "stop": 1900,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 612417238,
+   "worker": "vm"
+  },
+  "cdddaddde3eaa278": {
+   "id": "cdddaddde3eaa278",
+   "start": 1900,
+   "stop": 1920,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 723678595,
+   "worker": "local"
+  },
+  "78045acc89059b92": {
+   "id": "78045acc89059b92",
+   "start": 1920,
+   "stop": 1940,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 516270259,
+   "worker": "local"
+  },
+  "711e8e52e2719140": {
+   "id": "711e8e52e2719140",
+   "start": 1940,
+   "stop": 1960,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 563435582,
+   "worker": "vm"
+  },
+  "f140c1dec6c66601": {
+   "id": "f140c1dec6c66601",
+   "start": 1960,
+   "stop": 1980,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 486835370,
+   "worker": "local"
+  },
+  "5c71546ba894f4e9": {
+   "id": "5c71546ba894f4e9",
+   "start": 1980,
+   "stop": 2000,
+   "seed": "pzc-partia",
+   "iterations": 200000,
+   "state": "done",
+   "value": 865724063,
+   "worker": "local"
+  }
+ }
+}

@@ -1,0 +1,5 @@
+2026-12-21T16:46:36.465491046Z app[web.1]: [2026-12-21 16:46:36,460] ERROR in app: Exception on /state/faulttest [POST]
+2026-12-21T16:46:36.465496525Z app[web.1]: Traceback (most recent call last):
+2026-12-21T16:46:36.465559138Z app[web.1]:     with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:
+2026-12-21T16:46:36.465566189Z app[web.1]:     return io.open(self, mode, buffering, encoding, errors, newline)
+2026-12-21T16:46:36.465571157Z app[web.1]: PermissionError: [Errno 13] Permission denied: '/data/faulttest.json'

@@ -1,0 +1,2 @@
+drwxr-xr-x 2 root root 4096 Dec 21 16:46 /var/lib/dokku/data/storage/pzc-stan
+drwxr-xr-x 2 dokku dokku 4096 Dec 21 16:46 /var/lib/dokku/data/storage/pzc-stan

@@ -1,0 +1,3 @@
+Zmiana procesu: fefac8015d42 -> 967413196ea0
+Instancja: web.1 -> web.1
+OK: sprawdz zapis-z2.json

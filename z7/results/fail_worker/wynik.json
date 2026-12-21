@@ -1,0 +1,57 @@
+{
+ "seed": "pzc-partia",
+ "iterations": 200000,
+ "chunks": [
+  {
+   "start": 0,
+   "stop": 200,
+   "value": 474991897
+  },
+  {
+   "start": 200,
+   "stop": 400,
+   "value": 74557014
+  },
+  {
+   "start": 400,
+   "stop": 600,
+   "value": 526574075
+  },
+  {
+   "start": 600,
+   "stop": 800,
+   "value": 528110719
+  },
+  {
+   "start": 800,
+   "stop": 1000,
+   "value": 602807394
+  },
+  {
+   "start": 1000,
+   "stop": 1200,
+   "value": 445533523
+  },
+  {
+   "start": 1200,
+   "stop": 1400,
+   "value": 544854755
+  },
+  {
+   "start": 1400,
+   "stop": 1600,
+   "value": 160280520
+  },
+  {
+   "start": 1600,
+   "stop": 1800,
+   "value": 9200370
+  },
+  {
+   "start": 1800,
+   "stop": 2000,
+   "value": 405650125
+  }
+ ],
+ "total": 772560581
+}

@@ -1,0 +1,1 @@
+*/5 * * * * SSH_KEY=/home/dbanaszak/.ssh/pzc_backup /home/dbanaszak/side_projects/pzc_2026/z6/backup.sh /root/z6/data /home/dbanaszak/side_projects/pzc_2026/z6/backups/schedule root@2.30.161.81 >> /home/dbanaszak/side_projects/pzc_2026/z6/backups/schedule/cron.out 2>&1; echo "$(date -u +\%FT\%TZ) exit=$?" >> /home/dbanaszak/side_projects/pzc_2026/z6/backups/schedule/cron.out
